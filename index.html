@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nodar Aronia | Software Engineer (.NET, Angular, Flutter)</title>
+  <meta name="description" content="Portfolio of Nodar Aronia, a software engineer specializing in .NET Core backends, Angular web frontends, and Flutter mobile apps. Split tabbed dashboard layout.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Drifting Background Mesh Blobs -->
+  <div class="mesh-blob blob-1"></div>
+  <div class="mesh-blob blob-2"></div>
+  <div class="mesh-blob blob-3"></div>
+
+  <!-- Primary Asymmetrical Grid Wrapper -->
+  <div class="portfolio-grid-layout">
+
+    <!-- Left Column: Fixed Header & Navigation Sidebar -->
+    <aside class="sidebar-aside glass-card">
+      <div class="sidebar-header-info">
+        <div class="sidebar-avatar-container">
+          <img src="assets/avatar.jpg" alt="Nodar Aronia" class="sidebar-avatar">
+        </div>
+        <a href="#" class="logo">Nodar Aronia</a>
+        <h2 class="developer-title">Software Engineer</h2>
+        <p class="developer-tagline">Crafting robust .NET Core services, highly responsive Angular web applications, and fluid native mobile apps with Flutter.</p>
+
+        <!-- Vertical Tab Navigation Menu -->
+        <nav class="sidebar-nav">
+          <ul class="nav-list">
+            <li>
+              <a href="#about" class="nav-link active" data-tab="about">
+                <span class="nav-icon"><i class="fa-solid fa-user"></i></span>
+                <span class="nav-text">About</span>
+              </a>
+            </li>
+            <li>
+              <a href="#skills" class="nav-link" data-tab="skills">
+                <span class="nav-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                <span class="nav-text">Skills</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience" class="nav-link" data-tab="experience">
+                <span class="nav-icon"><i class="fa-solid fa-briefcase"></i></span>
+                <span class="nav-text">Experience</span>
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Social Links (Bottom of Sidebar) -->
+      <div class="sidebar-socials">
+        <a href="https://github.com/tieftraum" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/nodararonia/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.facebook.com/nodar.aronia" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/nodararonia/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Right Column: Scrollable Tab Content Viewing Panels -->
+    <main class="main-content-panel">
+
+      <!-- About Section -->
+      <section id="about" class="tab-panel active" aria-label="About Me">
+        <div class="panel-header">
+          <span class="panel-subtitle">Biography</span>
+          <h2 class="panel-title">About Me</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="about-card glass-card">
+          <p>
+            I am a full-stack Software Engineer with 6 years of professional experience, mainly working with <strong>.NET</strong> and <strong>Angular</strong>. I have successfully managed cloud infrastructures on Azure and AWS and am comfortable across the full stack.
+          </p>
+          <p>
+            As a UI-focused hobby, I've recently developed a strong interest in <strong>Flutter</strong>. I enjoy building user interfaces and want to continue exploring the framework by creating projects, improving my skills, and gaining more hands-on experience with mobile app development.
+          </p>
+          <p>
+            I take my work seriously and I'm always up for a challenge.
+          </p>
+
+          <div class="about-languages-container">
+            <h4 class="languages-title">Languages</h4>
+            <div class="languages-grid">
+              <div class="language-item">
+                <span class="lang-name">Georgian</span>
+                <span class="lang-level">Native</span>
+              </div>
+              <div class="language-item">
+                <span class="lang-name">English</span>
+                <span class="lang-level">Professional</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="tab-panel" aria-label="Technical Skills">
+        <div class="panel-header">
+          <span class="panel-subtitle">Core Capabilities</span>
+          <h2 class="panel-title">Technical Stack</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Backend & .NET Skill Card -->
+          <div class="skill-category-card purple-glow glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-dotnet"><i class="fa-brands fa-microsoft"></i></div>
+              <h3>Backend & .NET</h3>
+            </div>
+            <p class="category-desc">Designing scalable Web APIs, entity frameworks, and secure microservices.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">.NET Core</span>
+              <span class="skill-tag">ASP.NET Core</span>
+              <span class="skill-tag">Entity Framework</span>
+              <span class="skill-tag">Dapper</span>
+              <span class="skill-tag">Minimal APIs</span>
+              <span class="skill-tag">FluentValidation</span>
+            </div>
+          </div>
+
+          <!-- Mobile Skill Card -->
+          <div class="skill-category-card cyan-glow glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-flutter"><i class="fa-solid fa-mobile-screen"></i></div>
+              <h3>Mobile & Flutter</h3>
+            </div>
+            <p class="category-desc">Compiling cross-platform native applications with 60 FPS fluid state flows.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Flutter SDK</span>
+              <span class="skill-tag">Dart</span>
+              <span class="skill-tag">BLoC / Cubit</span>
+              <span class="skill-tag">Riverpod</span>
+              <span class="skill-tag">FlutterFire</span>
+            </div>
+          </div>
+
+          <!-- Web Frontend Skill Card -->
+          <div class="skill-category-card crimson-glow glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-angular"><i class="fa-brands fa-angular"></i></div>
+              <h3>Frontend & Angular</h3>
+            </div>
+            <p class="category-desc">Building single-page clients, modular layouts, and reactive pipelines.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">RxJS</span>
+            </div>
+          </div>
+
+          <!-- Cloud Infrastructure -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-cloud"></i></div>
+              <h3>Cloud & DevOps</h3>
+            </div>
+            <p class="category-desc">Deploying to cloud instances, container solutions, and automate builds.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Azure</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">Supabase</span>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Databases & Caches</h3>
+            </div>
+            <p class="category-desc">Setting up transactional database schemas, caching layers, and storage buckets.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">SQL Server</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Redis</span>
+            </div>
+          </div>
+
+          <!-- Software Practices -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-square-check"></i></div>
+              <h3>Software Practices</h3>
+            </div>
+            <p class="category-desc">Ensuring clean architectures, maintainable decoupling, and clean patterns.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Clean Architecture</span>
+              <span class="skill-tag">CQRS</span>
+              <span class="skill-tag">SOLID Principles</span>
+              <span class="skill-tag">DRY / KISS</span>
+              <span class="skill-tag">YAGNI</span>
+              <span class="skill-tag">Separation of Concerns</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="tab-panel" aria-label="Work Experience">
+        <div class="panel-header">
+          <span class="panel-subtitle">Professional Path</span>
+          <h2 class="panel-title">Work Experience</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Job 1 -->
+          <div class="timeline-card glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">08/2021 — Present</span>
+              <span class="company-badge badge-dotnet">GeeksForLess (Remote)</span>
+            </div>
+            <h3 class="timeline-title">Senior Full Stack Developer</h3>
+            <p class="timeline-desc">Work across both cloud-based and on-premise applications — the stack varies by project but .NET on the backend and Angular on the frontend are the constants. Maintain infrastructure on Azure and AWS. Design backend services using Clean Architecture principles. Build features and fix bugs on production Flutter mobile apps using Cubit/BLoC state management.</p>
+            <div class="timeline-tech">
+              <span>.NET</span>
+              <span>Angular</span>
+              <span>Flutter</span>
+              <span>Azure</span>
+              <span>AWS</span>
+              <span>ASP.NET Core</span>
+              <span>EF Core</span>
+              <span>Dapper</span>
+              <span>PostgreSQL</span>
+              <span>Redis</span>
+              <span>Docker</span>
+              <span>.NET Aspire</span>
+              <span>GitHub Actions</span>
+            </div>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="timeline-card glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">01/2021 — 09/2021</span>
+              <span class="company-badge badge-angular">Irao (Tbilisi, Georgia)</span>
+            </div>
+            <h3 class="timeline-title">Full Stack Developer</h3>
+            <p class="timeline-desc">Worked on internal on-premise applications for an insurance company, mainly developing various calculator tools for car, home, and pet insurance packages. Developed REST APIs using ASP.NET Core, C#, SQL Server, and Angular. Implemented Redis caching to optimize calculation speeds.</p>
+            <div class="timeline-tech">
+              <span>ASP.NET Core</span>
+              <span>C#</span>
+              <span>SQL Server</span>
+              <span>Angular</span>
+              <span>Redis</span>
+            </div>
+          </div>
+
+          <!-- Job 3 -->
+          <div class="timeline-card glass-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">02/2019 — 02/2021</span>
+              <span class="company-badge badge-flutter">Nugios Technologies (Tbilisi, Georgia)</span>
+            </div>
+            <h3 class="timeline-title">Junior Software Developer</h3>
+            <p class="timeline-desc">Gained exposure to production systems architecture, debugged applications under senior developer mentorship, and solved logic defects. Gradually took on backend tasks using C# and ASP.NET Core for database integrations.</p>
+            <div class="timeline-tech">
+              <span>.NET Core</span>
+              <span>C#</span>
+              <span>SQL Server</span>
+              <span>Software Practices</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>
