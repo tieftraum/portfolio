@@ -721,69 +721,165 @@ button {
    RESPONSIVE DESIGN BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1023px) {
+  html, body {
+    overflow-x: hidden;
+  }
+
   body {
-    overflow: auto; /* Enable page scroll on mobile */
+    overflow-y: auto; /* Enable page scroll on mobile */
   }
 
   .portfolio-grid-layout {
     display: flex;
     flex-direction: column;
-    gap: 24px;
-    padding: 20px;
+    gap: 20px;
+    padding: 16px;
     height: auto;
     overflow: visible;
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    box-sizing: border-box;
   }
 
-  .sidebar-aside {
-    padding: 24px;
-    height: auto;
-    gap: 24px;
+  /* Reset sidebar-aside outer card container on mobile to let children display as standalone cards */
+  .sidebar-aside.glass-card {
+    display: contents;
   }
 
+  .sidebar-top-group {
+    display: contents;
+  }
+
+  /* Header card styling for mobile */
+  .sidebar-header-info {
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    padding: 24px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    order: 1;
+  }
+
+  /* Compact avatar size for smartphones */
+  .sidebar-avatar-container {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 16px;
+  }
+
+  /* Sticky floating glass navigation menu on mobile */
   .sidebar-nav {
-    margin-top: 24px;
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.75); /* matches --bg-primary but translucent */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border-glass-active);
+    border-radius: 12px;
+    padding: 8px;
+    margin-top: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    order: 2;
   }
 
+  /* Grid layout for buttons - wraps nicely without horizontal overflow */
   .nav-list {
     flex-direction: row;
-    overflow-x: auto;
-    padding-bottom: 8px;
-    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .nav-list li {
+    flex-shrink: 0;
   }
 
   .nav-link {
-    padding: 10px 14px;
+    padding: 8px 12px;
     white-space: nowrap;
     border-radius: 6px;
+    font-size: 0.85rem;
+    gap: 6px;
   }
 
+  /* Independent glass card for socials below the profile header */
   .sidebar-socials {
     justify-content: center;
-    margin-top: 10px;
+    margin-top: 0;
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    padding: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    order: 4;
   }
 
   .main-content-panel {
     height: auto;
     overflow-y: visible;
     padding-right: 0;
+    width: 100%;
+    order: 3;
   }
 
   .tab-panel {
-    padding: 10px 0 40px;
+    padding: 8px 0 40px;
+  }
+
+  /* Spacing and card adjustments for content */
+  .about-card {
+    padding: 20px;
+  }
+
+  .skill-category-card {
+    padding: 20px;
+  }
+
+  .timeline-card {
+    padding: 20px;
+  }
+
+  .timeline-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
   }
 }
 
 @media (max-width: 480px) {
-  .hero-title {
-    font-size: 2.2rem;
+  .portfolio-grid-layout {
+    padding: 12px;
+    gap: 16px;
   }
 
-  .hero-card {
-    padding: 30px 20px;
+  .logo {
+    font-size: 1.8rem;
   }
 
-  .about-card {
-    padding: 20px;
+  .developer-title {
+    font-size: 1.05rem;
+  }
+
+  .developer-tagline {
+    font-size: 0.8rem;
+    margin-top: 10px;
+  }
+
+  .about-card, 
+  .skill-category-card, 
+  .timeline-card {
+    padding: 16px;
   }
 }
 
